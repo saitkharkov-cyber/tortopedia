@@ -1598,7 +1598,7 @@ object {
   margin: 0 0 26px;
 }
 #crumbs a {
-  color: #f6a8c6;
+  color: #A82D61
 }
 .page-title {
   font-size: 60px;
@@ -1996,7 +1996,8 @@ object {
   margin-bottom: 0;
 }
 #secondary .widget ul li a {
-  color: #666;
+  color: #2f2f2f;
+  text-decoration: none;
 }
 #secondary .widget ul li a:hover {
   text-decoration: none;
