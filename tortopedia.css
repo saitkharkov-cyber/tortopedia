@@ -857,7 +857,10 @@ textarea {
   outline: none;
 }
 a {
-  color: #81c9c7;
+  color: #087780;
+  text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
 }
 a:hover,
 a:focus,
@@ -1642,7 +1645,7 @@ object {
   font-family: "Marck Script",cursive;
   line-height: 60px;
   font-weight: normal;
-  color: #f6a8c6;
+  color: #A82D61;
   margin: 0 0 30px;
   letter-spacing: -1px;
 }
