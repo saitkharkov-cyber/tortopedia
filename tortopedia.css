@@ -857,7 +857,7 @@ textarea {
   outline: none;
 }
 a {
-  color: #087780;
+  color: #003962;
   text-decoration: underline;
     text-underline-offset: 3px;
     text-decoration-thickness: 1px;
@@ -1598,7 +1598,7 @@ object {
   margin: 0 0 26px;
 }
 #crumbs a {
-  color: #A82D61
+  color: #A82D61;
 }
 .page-title {
   font-size: 60px;
@@ -3271,7 +3271,7 @@ html {
 
   .content-area .post .entry-header h1.entry-title,
   .content-area .page .entry-header h1.entry-title {
-    color:#e978a4;
+    color:#A82D61;
   }
 
   .entry-content>ul:first-of-type a {
