@@ -737,7 +737,7 @@ html {
   box-sizing: inherit;
 }
 body {
-  color:#666;
+  color:#2f2f2f;
   font:16px/28px "Open Sans", sans-serif;
   background:#f7f6f4;
   overflow-y: scroll;
@@ -1765,7 +1765,7 @@ object {
 #primary .page .entry-content h5,
 #primary .post .entry-content h6,
 #primary .page .entry-content h6 {
-  color: #555;
+  color: #2f2f2f;
 }
 #primary .post .entry-content h1,
 #primary .page .entry-content h1 {
