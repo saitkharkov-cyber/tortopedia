@@ -289,6 +289,41 @@ The visual sequence should follow the article's actual workflow.
 
 ---
 
+## Content and visual drift prevention
+
+After significant visual or editorial changes, verify:
+
+- text matches the approved illustrations;
+- illustrations match the actual tutorial sequence;
+- materials, colors, quantities and construction details remain consistent;
+- cream and fondant decoration methods are not mixed;
+- RU and UA versions remain synchronized.
+
+Repeat affected checks after subsequent changes.
+
+Do not reopen approved content without a specific reason.
+
+---
+
+## Image placement lock
+
+Before inserting or moving an image:
+
+1. Identify its exact decoration method and tutorial branch.
+2. Inspect the enclosing H2 and H3 in the actual source.
+3. Identify the precise insertion point.
+4. Verify that the target is unique.
+5. Make the smallest necessary change.
+6. Verify placement independently in RU and UA.
+
+Never use a repeated H3 heading as the sole insertion marker.
+
+Avoid broad regular expressions spanning multiple sections.
+
+When automated editing becomes unreliable, prefer a precise manual source edit.
+
+---
+
 ## Responsive image preparation
 
 After an image is explicitly approved:
@@ -456,6 +491,43 @@ Do not assume every generated change belongs in the commit.
 
 ---
 
+## Asset review before staging
+
+Before Git staging:
+
+- compare article image files with references in RU and UA source;
+- verify that every approved visual is integrated;
+- verify that every referenced image exists;
+- verify all responsive variants;
+- identify unused or abandoned image variants;
+- check other repository references before excluding unused assets.
+
+Do not automatically delete unused images.
+
+An approved but unreferenced image may indicate incomplete integration rather than an unnecessary asset.
+
+---
+
+## Generated mass-diff rule
+
+Publishing a new article may legitimately modify many existing pages through shared templates, recent-post widgets, categories and navigation.
+
+When mass changes appear:
+
+1. Inspect git diff --stat.
+2. Inspect representative existing pages and affected categories.
+3. Identify the actual cause of repeated changes.
+4. Verify that remaining changes follow the expected pattern.
+5. Separate unrelated changes from the current publication.
+
+Do not confuse LF/CRLF warnings with actual content changes.
+
+Do not revert expected generated changes merely because many files are affected.
+
+Stage only changes belonging to the current publication.
+
+---
+
 ## Git rule
 
 Never use:
@@ -494,6 +566,57 @@ Do not create endless documentation-only commit loops.
 
 ---
 
+## Article Production State
+
+For complex or multi-session articles, maintain a compact working state.
+
+Record:
+
+- article topic and post_id;
+- current production stage;
+- completed stages;
+- approved editorial and technical decisions;
+- unresolved issues;
+- next concrete action.
+
+Keep temporary production state separate from ARTICLE_PASSPORT.
+
+Update the state at meaningful milestones or before ending a session.
+
+On resumption, verify recorded state against actual repository files.
+
+Do not reopen approved decisions without a concrete reason.
+
+---
+
+## Visual Registry
+
+For articles containing multiple illustrations, maintain a compact visual registry.
+
+For each illustration record:
+
+- visual ID;
+- purpose;
+- decoration method or tutorial branch;
+- target H2 and H3;
+- approved source image;
+- responsive filenames and actual dimensions;
+- approval status;
+- RU integration status;
+- UA integration status.
+
+Use the following lifecycle:
+
+planned → generated → approved → prepared → integrated RU/UA → verified.
+
+Do not treat an approved image as integrated until its presence in both source files is confirmed.
+
+Do not treat an integrated image as verified until its actual placement and rendering have been checked.
+
+Keep approved visual decisions stable unless a factual, technical, or significant visual defect is identified.
+
+---
+
 ## Tortopedia-shop rule
 
 Shop opportunities are discovered from real reader needs.
@@ -506,6 +629,73 @@ Where appropriate:
 
 - mention a simple household alternative;
 - present a ready product as convenience, not necessity.
+
+---
+
+## HTML sitemap rule
+
+The HTML sitemap is currently maintained manually.
+
+For every new article:
+
+- update src/html-sitemap/index.html;
+- update src/uk/html-sitemap/index.html;
+- insert links into the appropriate category;
+- verify localized titles and URLs;
+- complete these changes before the final build and publish;
+- verify both generated HTML sitemaps.
+
+Do not confuse the recent-post widget with the actual HTML sitemap content.
+
+Never edit generated HTML sitemaps directly.
+
+---
+
+## XML sitemap rule
+
+The XML sitemap is generated automatically by src/sitemap.njk
+using collections.all.
+
+The lastmod value follows this priority:
+
+1. updated;
+2. published;
+3. calculated listingLastmod, where available.
+
+Multilingual alternate links are generated from hreflang_ru
+and hreflang_uk using ru-UA and uk-UA language codes.
+
+For every new or substantially updated article, verify:
+
+- inclusion of both localized URLs;
+- correct lastmod values;
+- reciprocal hreflang links;
+- consistency with canonical URLs;
+- exclusion of service URLs.
+
+Do not modify sitemap.xml manually.
+
+Do not update dates merely to simulate content freshness.
+
+Verify the current sitemap generation logic before changing
+these rules.
+
+---
+
+## Sufficiency and stopping rule
+
+The goal is a useful, accurate and complete article,
+not endless optimization.
+
+Once a result meets the requirements and receives user approval:
+
+- preserve the approved result;
+- do not initiate cosmetic revisions without concrete benefit;
+- distinguish mandatory corrections from optional improvements;
+- avoid repeating successful checks unless affected by later changes;
+- proceed to the next production stage.
+
+Do not sacrifice factual accuracy, usability or safety for speed.
 
 ---
 
