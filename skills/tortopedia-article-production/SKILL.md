@@ -155,6 +155,35 @@ Do not treat it as visible content or Schema.org markup.
 
 ## Writing rule
 
+### Search intent
+
+Every content section must contribute to solving the reader's primary task.
+Preserve the approved intent and scope defined in ARTICLE_PASSPORT.
+
+### Long-tail queries
+
+Address specific practical questions naturally within relevant sections.
+Do not create headings or sections solely to target keywords.
+
+### Scannable content
+
+- Use short, focused paragraphs.
+- Maintain a clear H2/H3 hierarchy.
+- Use lists and tables where they improve understanding.
+- Include a concise key-takeaways block immediately after the introduction.
+- Provide actual practical answers, not a preview of article contents.
+- Finalize these takeaways after writing and fact-checking the article.
+- Apply the same principles to both RU and UA versions.
+
+### Benefit-driven headings
+
+Headings should communicate the practical question being answered
+or the result the reader can achieve.
+
+Avoid vague headings, keyword stuffing and clickbait.
+
+### General writing requirements
+
 The article must solve the reader's task first.
 
 SEO data guides content decisions but must not turn the article into keyword stuffing.
