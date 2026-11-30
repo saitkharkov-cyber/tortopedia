@@ -57,6 +57,11 @@ module.exports = function (eleventyConfig) {
       .map(value => value instanceof Date ? value : new Date(value))
       .filter(date => !Number.isNaN(date.getTime()));
 
+    if (pageUrl.includes("/category/") && pageData.updated) {
+      const updated = pageData.updated instanceof Date ? pageData.updated : new Date(pageData.updated);
+      if (!Number.isNaN(updated.getTime())) dates.push(updated);
+    }
+
     if (!dates.length) {
       return null;
     }
