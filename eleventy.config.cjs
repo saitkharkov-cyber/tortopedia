@@ -22,7 +22,7 @@ module.exports = function (eleventyConfig) {
 
     return allPages
       .filter(item =>
-        item.data.category_slug === categorySlug &&
+        (item.data.category_slug === categorySlug || (Array.isArray(item.data.additional_categories) && item.data.additional_categories.includes(categorySlug))) &&
         item.data.lang === lang &&
         item.data.published
       )
@@ -44,7 +44,7 @@ module.exports = function (eleventyConfig) {
     } else if (pageUrl.includes("/category/") && pageData.category_slug) {
       items = allPages
         .filter(item =>
-          item.data.category_slug === pageData.category_slug &&
+          (item.data.category_slug === pageData.category_slug || (Array.isArray(item.data.additional_categories) && item.data.additional_categories.includes(pageData.category_slug))) &&
           item.data.lang === pageData.lang &&
           item.data.published
         );

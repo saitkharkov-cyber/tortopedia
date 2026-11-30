@@ -439,4 +439,16 @@
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/tort-dlya-rybaka/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/tort-dlya-rybalky/"/>
   </url>
+  <url>
+    <loc>https://tortopedia.in.ua/category/torty-na-prazdniki/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/category/torty-na-prazdniki/"/>
+    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/category/torty-na-svyata/"/>
+  </url>
+  <url>
+    <loc>https://tortopedia.in.ua/uk/category/torty-na-svyata/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/category/torty-na-prazdniki/"/>
+    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/category/torty-na-svyata/"/>
+  </url>
 </urlset>

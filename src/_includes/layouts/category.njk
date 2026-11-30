@@ -17,8 +17,24 @@
 </div>
 {% endif -%}
 {% set categoryArticles = collections.all | categoryArticlesFor(category_slug, lang) %}
-{% for item in categoryArticles %}
-<article id="post-{{ item.data.post_id }}" class="post-{{ item.data.post_id }} post type-post status-publish format-standard has-post-thumbnail hentry category-{{ category_slug }}">
+{%- if category_slug == "torty-na-prazdniki" -%}
+  {%- set holidayGroups = [
+    { topic: "new-year", title: "Новый год" },
+    { topic: "easter", title: "Пасха" },
+    { topic: "birthday", title: "День рождения" },
+    { topic: "september-1", title: "1 сентября" }
+  ] -%}
+{%- else -%}
+  {%- set holidayGroups = [{ topic: "all", title: "" }] -%}
+{%- endif -%}
+
+{% for group in holidayGroups -%}
+{%- if group.topic != "all" -%}
+<h2 class="holiday-group-title">{{ group.title }}</h2>
+{%- endif -%}
+{%- for item in categoryArticles -%}
+{% if group.topic == "all" or item.data.holiday_topic == group.topic -%}
+{{ "\n\n" }}<article id="post-{{ item.data.post_id }}" class="post-{{ item.data.post_id }} post type-post status-publish format-standard has-post-thumbnail hentry category-{{ category_slug }}">
 <a href="{{ item.url }}" class="post-thumbnail"><img width="{{ item.data.image_width }}" height="{{ item.data.image_height }}" src="{{ item.data.image_src | rootImagePath }}" class="attachment-bakes-and-cakes-image size-bakes-and-cakes-image wp-post-image" alt="{{ item.data.image_alt }}"></a>
 <div class="text-holder">
 <header class="entry-header">
@@ -30,8 +46,10 @@
 </footer>
 </div>
 </article>
-{% endfor %}
-{{ content | safe }}
+{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}
+{{ "\n\n" }}{{ content | safe }}
 </main>
 </div>
 {% include "partials/sidebar.njk" %}
