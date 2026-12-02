@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://tortopedia.in.ua/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/"/>
   </url>
@@ -281,7 +281,7 @@
   </url>
   <url>
     <loc>https://tortopedia.in.ua/uk/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/"/>
   </url>
@@ -387,13 +387,13 @@
   </url>
   <url>
     <loc>https://tortopedia.in.ua/category/idei-i-vdohnovenie/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/category/idei-i-vdohnovenie/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/category/idei-ta-nathnennya/"/>
   </url>
   <url>
     <loc>https://tortopedia.in.ua/uk/category/idei-ta-nathnennya/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/category/idei-i-vdohnovenie/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/category/idei-ta-nathnennya/"/>
   </url>
@@ -428,10 +428,10 @@
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/category/torty-na-svyata/"/>
   </url>
   <url>
-    <loc>https://tortopedia.in.ua/uk/tort-futbolne-pole/</loc>
-    <lastmod>2026-09-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/tort-futbolnoe-pole/"/>
-    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/tort-futbolne-pole/"/>
+    <loc>https://tortopedia.in.ua/kak-pokrasit-mastiku-krasitelem/</loc>
+    <lastmod>2018-02-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/kak-pokrasit-mastiku-krasitelem/"/>
+    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/kak-pokrasit-mastiku-krasitelem/"/>
   </url>
   <url>
     <loc>https://tortopedia.in.ua/tort-futbolnoe-pole/</loc>
@@ -446,9 +446,21 @@
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/kak-pokrasit-mastiku-krasitelem/"/>
   </url>
   <url>
-    <loc>https://tortopedia.in.ua/kak-pokrasit-mastiku-krasitelem/</loc>
-    <lastmod>2018-02-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/kak-pokrasit-mastiku-krasitelem/"/>
-    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/kak-pokrasit-mastiku-krasitelem/"/>
+    <loc>https://tortopedia.in.ua/uk/tort-futbolne-pole/</loc>
+    <lastmod>2026-09-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/tort-futbolnoe-pole/"/>
+    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/tort-futbolne-pole/"/>
+  </url>
+  <url>
+    <loc>https://tortopedia.in.ua/kak-pokrasit-krem-dlya-torta/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/kak-pokrasit-krem-dlya-torta/"/>
+    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/yak-zrobyty-kolorovyi-krem-dlya-torta/"/>
+  </url>
+  <url>
+    <loc>https://tortopedia.in.ua/uk/yak-zrobyty-kolorovyi-krem-dlya-torta/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/kak-pokrasit-krem-dlya-torta/"/>
+    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/yak-zrobyty-kolorovyi-krem-dlya-torta/"/>
   </url>
 </urlset>
