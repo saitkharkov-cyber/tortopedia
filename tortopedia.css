@@ -4034,3 +4034,19 @@ html {
         z-index: 9999;
     }
 }
+/* Article heading above hero image */
+.single-post .article-heading {
+  padding: 33px 33px 15px;
+  background: #fff;
+}
+
+.single-post .article-heading h1.entry-title {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 767px) {
+  .single-post .article-heading {
+    padding: 20px 10px;
+  }
+}
