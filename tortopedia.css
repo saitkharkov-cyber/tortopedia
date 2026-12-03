@@ -3802,3 +3802,74 @@ html {
         font-size: 15px;
     }
 }
+
+/* Seasonal slider and compact banners */
+.banner li.seasonal-slide .banner-text .text {
+    color: #23483b;
+    text-shadow: none;
+}
+
+.banner li.seasonal-slide .banner-text .title {
+    font-size: clamp(30px, 3.5vw, 56px) !important;
+    line-height: 1.1 !important;
+}
+
+.banner li.seasonal-slide .banner-text .btn {
+    color: #23483b !important;
+    border-color: #23483b !important;
+    background: transparent;
+}
+
+.banner li.seasonal-slide .banner-text .btn:hover {
+    background: #23483b;
+    color: #fff !important;
+}
+
+.seasonal-banner:not(.seasonal-banner--home-mobile) {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    align-items: center;
+    background: #f5eee5;
+}
+
+.seasonal-banner:not(.seasonal-banner--home-mobile) img {
+    height: 180px;
+    object-fit: cover;
+    object-position: left center;
+}
+
+.seasonal-banner:not(.seasonal-banner--home-mobile) .seasonal-banner__content {
+    position: static;
+    transform: none;
+    width: auto;
+    padding: 15px;
+}
+
+@media (max-width: 767px) {
+    .seasonal-banner:not(.seasonal-banner--home-mobile) {
+        grid-template-columns: 110px 1fr;
+    }
+
+    .seasonal-banner:not(.seasonal-banner--home-mobile) img {
+        height: 120px;
+        aspect-ratio: auto;
+    }
+
+    .seasonal-banner:not(.seasonal-banner--home-mobile) strong {
+        font-size: 17px;
+    }
+
+    .seasonal-banner:not(.seasonal-banner--home-mobile) .seasonal-banner__content {
+        padding: 8px;
+    }
+
+    .seasonal-banner:not(.seasonal-banner--home-mobile) .seasonal-banner__content > span:not(.seasonal-banner__btn) {
+        display: none;
+    }
+
+    .seasonal-banner:not(.seasonal-banner--home-mobile) .seasonal-banner__btn {
+        padding: 6px 12px;
+        font-size: 13px;
+        margin-top: 8px;
+    }
+}

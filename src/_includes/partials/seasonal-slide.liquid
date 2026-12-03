@@ -1,0 +1,19 @@
+{%- if seasonal.enabled -%}
+{%- if lang == "uk-UA" -%}
+{%- assign item = seasonal.uk -%}
+{%- else -%}
+{%- assign item = seasonal.ru -%}
+{%- endif -%}
+<li class="seasonal-slide">
+<img src="/wp-content/uploads/seasonal/{{ seasonal.event }}/{{ seasonal.images.slider }}"
+     width="1908" height="500" alt="">
+<div class="banner-text">
+<div class="container">
+<div class="text">
+<strong class="title">{{ item.title }}</strong>
+<a class="btn" href="{{ item.url }}">{{ item.button }}</a>
+</div>
+</div>
+</div>
+</li>
+{%- endif -%}

@@ -11,6 +11,7 @@ active_page: home
 ---
 <div class="banner">
 <ul id="slider">
+{% include "partials/seasonal-slide.liquid" %}
 <li>
 <img src="../wp-content/uploads/2018/02/slider-1-min.webp" alt="Як пофарбувати мастику барвником" />
 <div class="banner-text">
@@ -35,7 +36,7 @@ active_page: home
 </li>
 </ul>
 </div>
-<div class="mobile-home-banner"><img src="/wp-content/uploads/2026/09/tortopedia-mobile-banner.webp" alt="Прикрашений торт"></div>
+{% include "partials/seasonal-mobile.liquid" %}
 <main tabindex="-1" id="content">	<section class="intro" id="about" tabindex="-1"
 >
 <div class="container">

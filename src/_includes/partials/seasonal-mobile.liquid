@@ -1,0 +1,21 @@
+<div class="mobile-home-banner">
+{%- if seasonal.enabled -%}
+{%- if lang == "uk-UA" -%}
+{%- assign item = seasonal.uk -%}
+{%- else -%}
+{%- assign item = seasonal.ru -%}
+{%- endif -%}
+<a class="seasonal-banner seasonal-banner--home-mobile" href="{{ item.url }}">
+<picture class="seasonal-banner__picture">
+<img src="/wp-content/uploads/seasonal/{{ seasonal.event }}/{{ seasonal.images.mobile }}" width="800" height="600" alt="">
+</picture>
+<div class="seasonal-banner__content">
+<strong>{{ item.title }}</strong>
+<span>{{ item.description }}</span>
+<span class="seasonal-banner__btn">{{ item.button }}</span>
+</div>
+</a>
+{%- else -%}
+<img src="/wp-content/uploads/2026/09/tortopedia-mobile-banner.webp" alt="{% if lang == 'uk-UA' %}Прикрашений торт{% else %}Украшенный торт{% endif %}">
+{%- endif -%}
+</div>

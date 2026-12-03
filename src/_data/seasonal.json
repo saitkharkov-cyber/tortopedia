@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "event": "new-year",
+  "images": {
+    "slider": "slider.webp",
+    "banner": "banner.webp",
+    "mobile": "mobile.webp"
+  },
+  "ru": {
+    "title": "Корпоративный торт на Новый год",
+    "description": "3 готовые идеи праздничного оформления",
+    "button": "Смотреть идеи",
+    "url": "/korporativnyi-tort-na-novyi-god-3-gotovye-idei/"
+  },
+  "uk": {
+    "title": "Корпоративний торт на Новий рік",
+    "description": "3 готові ідеї святкового оформлення",
+    "button": "Переглянути ідеї",
+    "url": "/uk/korporativnyi-tort-na-novyi-god-3-gotovye-idei/"
+  }
+}
