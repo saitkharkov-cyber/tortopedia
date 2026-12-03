@@ -9,7 +9,8 @@
 </form>
 </div>
 
-<div id="recent-posts-2" class="widget widget_recent_entries">
+{% if sidebar_promo %}{% include "partials/sidebar-promo.njk" %}
+{% endif %}<div id="recent-posts-2" class="widget widget_recent_entries">
 <h3 class="widget-title">Останні статті</h3>
 <ul>
 {% for post in collections.recentUk %}

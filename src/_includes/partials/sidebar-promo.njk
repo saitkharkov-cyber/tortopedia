@@ -1,0 +1,12 @@
+{%- if sidebar_promo -%}
+{%- set promo = sidebarPromos[sidebar_promo] -%}
+{%- if promo and promo.enabled and page.url != promo.url -%}
+<div class="widget sidebar-promo">
+  <a class="sidebar-promo__link" href="{{ promo.url }}">
+    <img src="{{ promo.image }}" width="640" height="640" alt="" loading="lazy">
+    <strong class="sidebar-promo__title">{{ promo.title }}</strong>
+    <span class="sidebar-promo__btn">{{ promo.button }}</span>
+  </a>
+</div>
+{%- endif -%}
+{%- endif -%}
