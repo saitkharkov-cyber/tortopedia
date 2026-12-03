@@ -1,5 +1,5 @@
 <header id="masthead" class="site-header">{% if seasonal.enabled and seasonal.decoration -%}
-<div class="seasonal-decoration" aria-hidden="true" style="background-image:url('/wp-content/uploads/seasonal/{{ seasonal.event }}/{{ seasonal.decoration }}')"></div>
+<div class="seasonal-decoration" data-season="{{ seasonal.event }}" aria-hidden="true" style="background-image:url('/wp-content/uploads/seasonal/{{ seasonal.event }}/{{ seasonal.decoration }}')"></div>
 {% endif -%}<div class="header-t">
 <div class="container">
 <div class="site-branding">
