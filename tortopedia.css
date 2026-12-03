@@ -3882,7 +3882,7 @@ html {
 .sidebar-promo__link {
     display: block;
     overflow: hidden;
-    border-radius: 8px;
+    border-radius: 0;
     background: #fff5f7;
     border: 1px solid #f0dce3;
     text-align: center;
