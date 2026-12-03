@@ -3706,6 +3706,10 @@ html {
     margin-bottom: 2px;
     font-weight: 700;
   }
+  #primary .post .entry-content table.responsive-table,
+  #primary .page .entry-content table.responsive-table {
+    border: 0;
+  }
 }
 .article-language-switch {
     margin: 20px 0;
