@@ -1612,8 +1612,8 @@ object {
 .content-area {
   float: left;
   width: 75%;
-  padding-left: 10px;
-  padding-right: 10px;
+  padding-left: 0;
+  padding-right: 0;
 }
 .content-area .post,
 .content-area .page {
@@ -2035,39 +2035,6 @@ object {
   padding: 0;
   margin: 7px 0 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #secondary .widget.widget_text .textwidget {
   padding: 17px 21px;
