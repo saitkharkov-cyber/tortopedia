@@ -26,7 +26,7 @@
   "headline": title,
   "description": seo_description,
   "image": image_src | absoluteUrl,
-  "datePublished": published | sitemapDate,
+  "datePublished": published | sitemapDate, "dateModified": (updated | sitemapDate) if updated else undefined,
   "inLanguage": lang,
   "mainEntityOfPage": canonical
 } %}
@@ -39,7 +39,7 @@
 {% set recipeIngredients = ["1 упаковка нежных воздушных зефиринок (зачастую 90 грамм)", "1 стакан сахарной пудры", "½ стакана картофельного или кукурузного крахмала", "1 ст. ложка молока или лимонного сока", "1 ч. л. сливочного масла", "по желанию пищевой краситель (сухой или гелевый)"] %}
 {% set recipeInstructions = [{ "@type": "HowToStep", "name": "Просеивание", "text": "Просейте посредством ситечка или органзы все крупные крупинки из сыпучих компонентов." }, { "@type": "HowToStep", "name": "Растапливание маршмеллоу", "text": "Растопите маршмеллоу с 1 чайной ложкой сливочного масла в микроволновой печи примерно 40 секунд или на водяной бане около 15 минут, непрерывно помешивая." }, { "@type": "HowToStep", "name": "Замешивание мастики", "text": "Добавьте столовую ложку молока или лимонного сока, перемешайте и по желанию добавьте пищевой краситель. Постепенно введите просеянный крахмал и сахарную пудру до пластичности. После остывания вымесите руками." }] %}
 {% endif %}
-{% set recipeSchema = { "@context": "https://schema.org", "@type": "Recipe", "name": title, "description": seo_description, "image": image_src | absoluteUrl, "datePublished": published | sitemapDate, "inLanguage": lang, "mainEntityOfPage": canonical, "author": { "@type": "Organization", "name": "Tortopedia" }, "recipeIngredient": recipeIngredients, "recipeInstructions": recipeInstructions } %}
+{% set recipeSchema = { "@context": "https://schema.org", "@type": "Recipe", "name": title, "description": seo_description, "image": image_src | absoluteUrl, "datePublished": published | sitemapDate, "dateModified": (updated | sitemapDate) if updated else undefined, "inLanguage": lang, "mainEntityOfPage": canonical, "author": { "@type": "Organization", "name": "Tortopedia" }, "recipeIngredient": recipeIngredients, "recipeInstructions": recipeInstructions } %}
 <script type="application/ld+json">{{ recipeSchema | jsonLd | safe }}</script>
 {% endif %}
 {% set homeUrl = "https://tortopedia.in.ua/uk/" if lang == "uk-UA" else "https://tortopedia.in.ua/" %}

@@ -9,15 +9,17 @@ eleventyExcludeFromCollections: true
 {%- if item.url and item.url != "/sitemap.xml" and item.url != "/google7b9afa6825f1a09a/" and item.url != "/google7b9afa6825f1a09a.html" %}
   <url>
     <loc>https://tortopedia.in.ua{{ item.url }}</loc>
-{%- if item.data.updated %}
-    <lastmod>{{ item.data.updated | sitemapDate }}</lastmod>
-{%- elif item.data.published %}
-    <lastmod>{{ item.data.published | sitemapDate }}</lastmod>
-{%- else %}
-{%- set listingLastmod = collections.all | listingLastmod(item.url, item.data) %}
-{%- if listingLastmod %}
-    <lastmod>{{ listingLastmod | sitemapDate }}</lastmod>
+{%- set lastmod = item.data.updated or item.data.published %}
+{%- if not lastmod %}
+{%- set lastmod = collections.all | listingLastmod(item.url, item.data) %}
 {%- endif %}
+{%- set lastmod = lastmod | sitemapDate %}
+{%- set pageLastmod = item.data.page_updated | sitemapDate %}
+{%- if pageLastmod and (not lastmod or pageLastmod > lastmod) %}
+{%- set lastmod = pageLastmod %}
+{%- endif %}
+{%- if lastmod %}
+    <lastmod>{{ lastmod }}</lastmod>
 {%- endif %}
 {%- if item.data.hreflang_ru and item.data.hreflang_uk %}
     <xhtml:link rel="alternate" hreflang="ru-UA" href="{{ item.data.hreflang_ru }}"/>
