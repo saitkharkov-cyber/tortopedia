@@ -3724,7 +3724,9 @@ html {
     display: block;
     max-width: 1170px;
     margin: 15px auto;
+    margin: 0 auto;
     border-radius: 8px;
+    border-radius: 0;
     overflow: hidden;
     background: #f3ede5;
     text-decoration: none !important;
@@ -3780,6 +3782,7 @@ html {
 @media (max-width: 767px) {
     .seasonal-banner {
         margin: 10px 15px;
+		margin: 0;
     }
 
     .seasonal-banner__picture img {
