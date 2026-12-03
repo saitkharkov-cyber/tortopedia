@@ -18,4 +18,8 @@
 </div>
 {% include "partials/navigation.njk" %}
 </header>
+{% if seasonal.enabled and seasonal.event == "new-year" %}
+<div class="seasonal-fixed seasonal-fixed--left" aria-hidden="true"></div>
+<div class="seasonal-fixed seasonal-fixed--right" aria-hidden="true"></div>
+{% endif %}
 {% include "partials/seasonal-banner.njk" %}
