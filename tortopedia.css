@@ -4020,3 +4020,17 @@ html {
         transform: rotate(8deg);
     }
 }
+/* Fixed seasonal garland */
+@media (min-width: 1200px) {
+    #masthead:has(.seasonal-decoration[data-season="new-year"]) {
+        padding-top: 44px;
+    }
+
+    .seasonal-decoration[data-season="new-year"] {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 9999;
+    }
+}
