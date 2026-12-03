@@ -3718,3 +3718,87 @@ html {
     border-radius: 4px;
     font-size: 15px;
 }
+/* Seasonal banner */
+.seasonal-banner {
+    position: relative;
+    display: block;
+    max-width: 1170px;
+    margin: 15px auto;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f3ede5;
+    text-decoration: none !important;
+}
+
+.seasonal-banner__picture {
+    display: block;
+}
+
+.seasonal-banner__picture img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: left center;
+}
+
+.seasonal-banner__content {
+    position: absolute;
+    top: 50%;
+    right: 4%;
+    width: 42%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #23483b;
+}
+
+.seasonal-banner__content strong {
+    display: block;
+    font-size: clamp(22px, 2.5vw, 32px);
+    line-height: 1.2;
+}
+
+.seasonal-banner__content > span {
+    display: block;
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+.seasonal-banner__content .seasonal-banner__btn {
+    display: inline-block;
+    padding: 10px 24px;
+    background: #235747;
+    color: #fff;
+    border-radius: 5px;
+    transition: background .2s;
+}
+
+.seasonal-banner:hover .seasonal-banner__btn {
+    background: #173e32;
+}
+
+@media (max-width: 767px) {
+    .seasonal-banner {
+        margin: 10px 15px;
+    }
+
+    .seasonal-banner__picture img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .seasonal-banner__content {
+        position: static;
+        width: auto;
+        transform: none;
+        padding: 15px;
+    }
+
+    .seasonal-banner__content strong {
+        font-size: 22px;
+    }
+
+    .seasonal-banner__content > span {
+        font-size: 15px;
+    }
+}
