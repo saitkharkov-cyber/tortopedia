@@ -1,5 +1,9 @@
 # Tortopedia Article Production
 
+## Technical automation v3 (pilot)
+
+Use the executable tools in `scripts/` for approved new RU/UA articles. See `scripts/README.md` and `scripts/manifest.example.json`. Before execution, inspect Git state, current regulation, actual templates, and the manifest. Run dry-run first, inspect its output, then obtain approval for the apply step. Use the source validator, current Eleventy build command, and build validator sequentially. These tools do not replace editorial, visual, category/navigation, live production or Git review. They do not commit, push or publish. Only approved assets may be processed; never regenerate an approved design merely to compose a hero. If a hero cannot be reproduced faithfully, propose an approved-source collage and obtain explicit approval. Do not upscale assets. For unsupported placement or template changes, stop and use the existing manual workflow.
+
 ## Purpose
 
 Use this skill for creating, revising, publishing, and validating Tortopedia articles.

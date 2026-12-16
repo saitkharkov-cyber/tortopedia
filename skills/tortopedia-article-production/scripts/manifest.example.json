@@ -1,0 +1,24 @@
+{
+  "post_id": 9999,
+  "published": "2026-12-16",
+  "text_approved": false,
+  "passport": {
+    "topic": "Example only",
+    "primary_intent": "Example only",
+    "primary_query": "Example only",
+    "primary_query_uk": "Example only",
+    "additional_intents": [],
+    "cluster_role": "Example only",
+    "format": "Example only",
+    "boundary": "Example only",
+    "key_difference": "Example only",
+    "related_post_ids": [],
+    "decision": "PENDING"
+  },
+  "ru": {"slug":"example-ru","markdown":"ru.md","category_slug":"idei-i-vdohnovenie","category_path":"idei-i-vdohnovenie","category_title":"Идеи и вдохновение"},
+  "uk": {"slug":"example-uk","markdown":"uk.md","category_slug":"idei-i-vdohnovenie","category_path":"idei-ta-nathnennya","category_title":"Ідеї та натхнення"},
+  "images": [
+    {"role":"hero","name":"example-hero","source":"hero.webp","approved":false,"alt":{"ru":"Пример","uk":"Приклад"}},
+    {"role":"inline","name":"example-inline","source":"inline.webp","approved":false,"alt":{"ru":"Пример оформления","uk":"Приклад оформлення"},"heading":{"ru":"1. Пример","uk":"1. Приклад"}}
+  ]
+}
