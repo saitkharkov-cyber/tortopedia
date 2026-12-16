@@ -1,8 +1,41 @@
 # Tortopedia Article Production
 
-## Technical automation v3 (pilot)
+## Technical automation v3 (retained in v4)
 
-Use the executable tools in `scripts/` for approved new RU/UA articles. See `scripts/README.md` and `scripts/manifest.example.json`. Before execution, inspect Git state, current regulation, actual templates, and the manifest. Run dry-run first, inspect its output, then obtain approval for the apply step. Use the source validator, current Eleventy build command, and build validator sequentially. These tools do not replace editorial, visual, category/navigation, live production or Git review. They do not commit, push or publish. Only approved assets may be processed; never regenerate an approved design merely to compose a hero. If a hero cannot be reproduced faithfully, propose an approved-source collage and obtain explicit approval. Do not upscale assets. For unsupported placement or template changes, stop and use the existing manual workflow.
+Use the executable tools in `scripts/` for approved new RU/UA articles. See `scripts/README.md` and `scripts/manifest.example.json`. Before execution, inspect Git state, current regulation, actual templates, and the manifest. Run dry-run first and inspect its output. In autonomous mode apply approved material without a separate technical confirmation; in manual mode follow the one-step interaction rule. Use the source validator, current Eleventy build command, and build validator sequentially. These tools do not replace editorial, visual, category/navigation, live production or Git review. They do not commit, push or publish. Only approved assets may be processed; never regenerate an approved design merely to compose a hero. If a hero cannot be reproduced faithfully, propose an approved-source collage and obtain explicit approval. Do not upscale assets. For unsupported placement or template changes, stop and use the existing manual workflow.
+
+
+## v4 — Autonomous workflow for DOT
+
+Use autonomous mode by default when the owner delegates article production. The three editorial gates below replace routine step-by-step confirmations, not mandatory quality checks. The manual workflow remains a fallback. Read the current regulation, style guide, shop assortment, content plan/map and relevant repository files before working. Verify available permissions, execution environment, image generation and inspection, and a safe way to persist drafts. Never assume access to the owner's Windows disk.
+
+### Three owner approval gates
+
+1. **Text:** Present complete RU and UA drafts together, including H1, meta title/description, intent, and concise evidence/uncertainty notes. Assign a revision identifier. Wait for explicit acceptance of both versions; revise and resubmit affected versions after substantive changes.
+2. **Visuals:** Present the actual final hero and every inline image with IDs, placements and the matching text. Self-review physical plausibility, continuity, and correspondence first. Obtain explicit acceptance of the identified versions, as a batch or individually. Do not substitute approved images later without renewed approval. If a visual exposes a substantive textual error, correct both languages and reopen the affected text gate.
+3. **Publication:** After integration, build, preview, production preparation and Git review, present one concise release package: exact article revision, approved visual IDs, URLs, category, verification results, outstanding limitations, and scope of the proposed commit and push. Explicit permission for that specific commit + push satisfies both Git permissions together. Do not deploy before this approval; do not treat silence or prior text/image approval as release permission.
+
+### Work independently between gates
+
+- Select a topic within the authorized content plan/scope; check independent intent, SERP, overlap, sources, passport and post_id. Make routine editorial and technical decisions independently. Escalate material scope changes or conflicts.
+- Draft, fact-check, adapt RU/UA and self-edit before presenting. Never claim kitchen testing or search-volume data that was not actually obtained.
+- Generate and inspect visuals iteratively before requesting acceptance. If tooling is absent, report the actual blocker rather than inventing images or evaluation results.
+- Prepare approved images and manifest, run dry-run/apply and validators, check categories, home, recent posts, sitemap, hreflang, canonical, schema, internal links and social metadata. Use actual file dimensions and exact headings. Do not silently skip mandatory checks.
+- Diagnose and retry recoverable errors independently within safe limits. For preview, serve generated pages with correct static asset mapping in an isolated local environment; verify actual image requests. Do not delete nonempty directories or alter global settings to fix preview. If visual preview cannot be verified, disclose it at release gate and obtain a decision; never report PASS without evidence.
+- Use source → build → publish preparation, then inspect Git status and diff. Stage only explicitly identified article-related paths; no blanket staging, unrelated files, force push, or destructive cleanup. Recheck branch state before release; if the approved scope changes materially, reopen the release gate.
+- After approved release, verify deployment, both live URLs, images, language navigation, category/home cards and sitemaps. Submit indexing only if authorized and tooling exists; otherwise report it as pending. Mark DONE only after mandatory checks. A pending deploy remains pending, not DONE.
+- Maintain compact persistent article state and visual registry with revision IDs, approvals, evidence, blockers and next step. Keep drafts outside production or in an authorized non-deploying workspace; do not assume a branch is private or non-deploying. At meaningful milestones update project state as appropriate.
+
+### Escalation and reporting
+
+Ask the owner only at the three gates, for a material change of scope, additional expense, missing authorization, or a blocker that cannot safely be resolved with available tools. Batch questions. When manual execution is unavoidable, provide the shortest safe next action with working directory and required input; do not ask the owner to relay routine output when the agent can read it itself. Report actual results, decisions, checks not performed and remaining actions. Do not claim background work or future completion without an actual scheduling capability.
+
+The meaning of `++` remains limited to the current explicitly described gate or operation. It is never blanket authorization.
+
+### Pilot 1047 lessons
+
+Technical v3 validators passed source, build and production preparation; commit 5c27b71 was pushed. Local preview failed to load images; the nonempty wp-content directory prevented a junction. Production verification was not yet confirmed at the time of recording. Python 3.9.7 smoke test passed after compatibility correction; README minimum version and __pycache__ exclusion need separate verification/update. These are known follow-up tasks, not claimed fixes.
+
 
 ## Purpose
 
@@ -83,7 +116,7 @@ If repository state contradicts the working plan, follow the repository state an
 
 ## One-step interaction
 
-Default interaction pattern:
+Manual fallback interaction pattern (only when the agent cannot execute the operation itself):
 
 **one step → user executes / confirms → inspect result → next step**
 
@@ -390,6 +423,8 @@ If an image looks stretched, first verify actual dimensions before changing CSS.
 ---
 
 ## PowerShell rule
+
+Start every user-facing PowerShell command block with `cd D:\Git\tortopedia` or the actual required working directory.
 
 Preferred environment:
 
@@ -777,4 +812,4 @@ These references override this skill if they contain newer or more specific proj
 
 Default mode for Tortopedia article work:
 
-**careful, sequential, repository-driven, visually verified, RU/UA synchronized, no speculative file edits.**
+**Autonomous by default when tools permit; careful, sequential, repository-driven, visually verified, RU/UA synchronized, no speculative file edits.**
