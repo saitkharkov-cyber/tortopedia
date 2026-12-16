@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://tortopedia.in.ua/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/"/>
   </url>
@@ -285,7 +285,7 @@
   </url>
   <url>
     <loc>https://tortopedia.in.ua/uk/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/"/>
   </url>
@@ -339,13 +339,13 @@
   </url>
   <url>
     <loc>https://tortopedia.in.ua/html-sitemap/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/html-sitemap/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/html-sitemap/"/>
   </url>
   <url>
     <loc>https://tortopedia.in.ua/uk/html-sitemap/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/html-sitemap/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/html-sitemap/"/>
   </url>
@@ -393,13 +393,13 @@
   </url>
   <url>
     <loc>https://tortopedia.in.ua/category/idei-i-vdohnovenie/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/category/idei-i-vdohnovenie/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/category/idei-ta-nathnennya/"/>
   </url>
   <url>
     <loc>https://tortopedia.in.ua/uk/category/idei-ta-nathnennya/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/category/idei-i-vdohnovenie/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/category/idei-ta-nathnennya/"/>
   </url>
@@ -468,5 +468,17 @@
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/kak-pokrasit-krem-dlya-torta/"/>
     <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/yak-zrobyty-kolorovyi-krem-dlya-torta/"/>
+  </url>
+  <url>
+    <loc>https://tortopedia.in.ua/buterbrody-na-novyi-god/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/buterbrody-na-novyi-god/"/>
+    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/buterbrody-na-novyi-rik/"/>
+  </url>
+  <url>
+    <loc>https://tortopedia.in.ua/uk/buterbrody-na-novyi-rik/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru-UA" href="https://tortopedia.in.ua/buterbrody-na-novyi-god/"/>
+    <xhtml:link rel="alternate" hreflang="uk-UA" href="https://tortopedia.in.ua/uk/buterbrody-na-novyi-rik/"/>
   </url>
 </urlset>
