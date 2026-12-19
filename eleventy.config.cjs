@@ -156,6 +156,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "_redirects": "_redirects" });
   eleventyConfig.addPassthroughCopy({ "src/google7b9afa6825f1a09a.html": "google7b9afa6825f1a09a.html" });
 
+  eleventyConfig.addPassthroughCopy({ "src/openai-business-profile-5e3b5b5c51017d74d6bb4cf8ae8e33d01d87ad32004523fd6844c8f517a2b25c.html": "openai-business-profile-5e3b5b5c51017d74d6bb4cf8ae8e33d01d87ad32004523fd6844c8f517a2b25c.html" });
+
   return {
     dir: {
       input: "src",
