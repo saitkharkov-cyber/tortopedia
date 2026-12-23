@@ -154,6 +154,7 @@ module.exports = function (eleventyConfig) {
   });
 
   eleventyConfig.addPassthroughCopy({ "_redirects": "_redirects" });
+  eleventyConfig.ignores.add("src/google7b9afa6825f1a09a.html");
   eleventyConfig.addPassthroughCopy({ "src/google7b9afa6825f1a09a.html": "google7b9afa6825f1a09a.html" });
 
 
