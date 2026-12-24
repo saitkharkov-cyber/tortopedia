@@ -695,3 +695,22 @@ https://tortopedia.in.ua/uk/category/uroki-lepki/
 ```
 
 Все фактические изменения сайта выполнять в основном проекте Tortopedia, если пользователь отдельно не поручил иное.
+
+## 24.12.2026 — Эксперимент по смене URL
+
+Цель: проверить влияние смены URL на индексацию ранее неиндексированных страниц.
+
+RU:
+- Старый: /kak-ukrasit-tort-na-den-rozhdeniya-muzhu/
+- Новый: /tort-muzhu-na-den-rozhdeniya/
+
+UA:
+- Старый: /uk/kak-ukrasit-tort-na-den-rozhdeniya-muzhu/
+- Новый: /uk/tort-cholovikovi-na-den-narodzhennia/
+
+Содержание статей, даты публикации и post_id сохранены.
+Внутренние ссылки, canonical, hreflang, HTML и XML sitemap обновлены.
+Старые страницы удалены из локального production.
+Локальная сборка и проверки пройдены.
+Публикация и отправка новых URL на индексацию ожидаются.
+Результат эксперимента: ожидается.
