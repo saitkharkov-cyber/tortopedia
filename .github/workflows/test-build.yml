@@ -15,16 +15,20 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
+
       - name: Install dependencies
         run: npm ci
+
       - name: Build website
         shell: powershell
         run: .\publish.ps1
+
       - name: Validate sitemap
         shell: powershell
         run: |
@@ -32,6 +36,19 @@ jobs:
           if (-not $sitemap.urlset.url) {
             throw "Invalid sitemap"
           }
+
+      - name: Save Git diff
+        shell: powershell
+        run: |
+          git diff --no-ext-diff --output=build-diff.patch
+
+      - name: Upload Git diff
+        uses: actions/upload-artifact@v4
+        with:
+          name: tortopedia-build-diff
+          path: build-diff.patch
+          retention-days: 7
+
       - name: Save build results
         uses: actions/upload-artifact@v4
         with:
