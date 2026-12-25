@@ -1,0 +1,40 @@
+name: Tortopedia Test Build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build website
+        shell: powershell
+        run: .\publish.ps1
+      - name: Validate sitemap
+        shell: powershell
+        run: |
+          [xml]$sitemap = Get-Content sitemap.xml -Raw
+          if (-not $sitemap.urlset.url) {
+            throw "Invalid sitemap"
+          }
+      - name: Save build results
+        uses: actions/upload-artifact@v4
+        with:
+          name: tortopedia-test-build
+          path: _site-pilot/
+          retention-days: 7
