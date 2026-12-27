@@ -291,5 +291,82 @@ var bakes_and_cakes_data = {"auto":"1","loop":"1","pager":"1","animation":"slide
 </script>
 <script type='text/javascript' src='../../wp-content/themes/bakes-and-cakes/js/custom.js'></script>
 <script type='text/javascript' src='../../wp-includes/js/wp-embed.min.js'></script>
+
+<script>
+(function () {
+    'use strict';
+
+    const article = document.querySelector('article .entry-content');
+    if (!article) return;
+
+    const sent = new Set();
+
+    function track(name, data) {
+        if (window.umami && typeof window.umami.track === 'function') {
+            window.umami.track(name, data);
+            return true;
+        }
+        return false;
+    }
+
+    function once(name) {
+        if (!sent.has(name) && track(name)) {
+            sent.add(name);
+        }
+    }
+
+    // Article scroll depth
+    function checkScroll() {
+        if (document.hidden) return;
+
+        const rect = article.getBoundingClientRect();
+        if (rect.top >= window.innerHeight || rect.height <= 0) return;
+
+        const depth = Math.min(100,
+            (window.innerHeight - rect.top) / rect.height * 100
+        );
+
+        [25, 50, 75, 100].forEach(function (level) {
+            if (depth >= level) once('scroll_' + level);
+        });
+    }
+
+    window.addEventListener('scroll', checkScroll, { passive: true });
+    window.addEventListener('resize', checkScroll);
+    window.addEventListener('load', checkScroll);
+
+    // Visible article reading time
+    let reading = 0;
+
+    setInterval(function () {
+        if (document.hidden || !document.hasFocus()) return;
+
+        const rect = article.getBoundingClientRect();
+        if (rect.bottom <= 0 || rect.top >= window.innerHeight) return;
+
+        reading++;
+
+        [15, 30, 60].forEach(function (seconds) {
+            if (reading >= seconds) once('reading_' + seconds + 's');
+        });
+    }, 1000);
+
+    // Internal article links
+    article.addEventListener('click', function (event) {
+        const link = event.target.closest('a[href]');
+        if (!link) return;
+
+        const url = new URL(link.href, location.href);
+
+        if (url.origin === location.origin &&
+            url.pathname !== location.pathname) {
+            track('internal_click', {
+                destination: url.pathname
+            });
+        }
+    });
+})();
+</script>
+
 </body>
 </html>
