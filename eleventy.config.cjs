@@ -1,9 +1,23 @@
 module.exports = function (eleventyConfig) {
+  function compareByUrl(a, b) {
+    const urlA = a.url || "";
+    const urlB = b.url || "";
+    return urlA < urlB ? -1 : urlA > urlB ? 1 : 0;
+  }
+
+  function compareArticles(a, b) {
+    return (new Date(b.data.published) - new Date(a.data.published))
+      || compareByUrl(a, b);
+  }
+
+  eleventyConfig.addFilter("sortByUrl", function (items) {
+    return Array.isArray(items) ? [...items].sort(compareByUrl) : [];
+  });
   function recentArticles(collectionApi, lang) {
     return collectionApi
       .getAll()
       .filter(item => item.data.published && item.data.lang === lang)
-      .sort((a, b) => new Date(b.data.published) - new Date(a.data.published))
+      .sort(compareArticles)
       .slice(0, 6);
   }
 
@@ -26,7 +40,7 @@ module.exports = function (eleventyConfig) {
         item.data.lang === lang &&
         item.data.published
       )
-      .sort((a, b) => new Date(b.data.published) - new Date(a.data.published));
+      .sort(compareArticles);
   });
 
   eleventyConfig.addFilter("listingLastmod", function (allPages, pageUrl, pageData) {
@@ -39,7 +53,7 @@ module.exports = function (eleventyConfig) {
     if (pageUrl === "/" || pageUrl === "/uk/") {
       items = allPages
         .filter(item => item.data.published && item.data.lang === pageData.lang)
-        .sort((a, b) => new Date(b.data.published) - new Date(a.data.published))
+        .sort(compareArticles)
         .slice(0, 6);
     } else if (pageUrl.includes("/category/") && pageData.category_slug) {
       items = allPages
