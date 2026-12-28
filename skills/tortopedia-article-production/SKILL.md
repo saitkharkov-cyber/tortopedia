@@ -515,6 +515,19 @@ Do not patch generated HTML as a shortcut.
 
 ---
 
+## Recipe structured data rule
+
+Follow section 15.5 of ARTICLE_PRODUCTION_REGULATION.md. Decide Recipe eligibility from the approved visible article content, not the title alone. Use Recipe for standalone reproducible food recipes, not incidental mixtures, storage advice or decoration techniques.
+
+- Preserve Article and BreadcrumbList; generate JSON-LD centrally through `src/_includes/partials/schema.njk`.
+- Single recipe: front matter `recipe` with `ingredients`, `instructions`, optional `recipeYield`.
+- Multiple recipes: front matter `recipes` array, each with `name`, `description`, `image`, `ingredients`, `instructions`, optional `recipeYield`. Never combine both keys.
+- Ingredients are strings; instructions are strings or HowToStep objects with text and relevant image when available. Use only approved content and preserve RU/UA equivalence.
+- Never invent quantities, yield, time, ratings, reviews or nutrition. Current template does not support time fields. Defer incomplete or contradictory recipes for editorial review.
+- Verify generated JSON-LD, recipe counts, fields, absolute image URLs and visible content in both languages before publish. For shared template changes, check existing schemas and sitemap for regressions. After publication, check Google Rich Results Test and report results without promising rich-result eligibility.
+
+---
+
 ## Build
 
 Use the current command defined in `package.json`.
